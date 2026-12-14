@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" font-family="Arial,sans-serif"><title>Admin panel · illustrative interface</title>
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#0a1629" opacity="1"/>
+<text x="25" y="40" fill="#f2f7ff" font-size="14" font-weight="500" text-anchor="start">09:41</text>
+<text x="365" y="40" fill="#45deeb" font-size="13" font-weight="700" text-anchor="end">DEMO</text>
+<rect x="24" y="75" width="30" height="30" rx="8" fill="#45deeb" opacity="1"/>
+<text x="39" y="97" fill="#0a1629" font-size="18" font-weight="800" text-anchor="middle">A</text>
+<text x="67" y="97" fill="#45deeb" font-size="15" font-weight="800" text-anchor="start">ATTENDANCE</text>
+<text x="23" y="163" fill="#f5f9ff" font-size="31" font-weight="750" text-anchor="start">Admin panel</text>
+<rect x="24" y="195" width="342" height="214" rx="20" fill="#142741" opacity="1"/>
+<circle cx="195" cy="296" r="80" fill="#0a1629"/>
+<circle cx="195" cy="268" r="26" fill="#45deeb"/>
+<path d="M145 344Q146 302 195 302Q244 302 245 344Z" fill="#45deeb"/>
+<rect x="69" y="293" width="252" height="2" rx="1" fill="#45deeb" opacity="1"/>
+<text x="25" y="445" fill="#45deeb" font-size="13" font-weight="700" text-anchor="start">SAMPLE VISIT</text>
+<rect x="24" y="462" width="342" height="57" rx="12" fill="#142741" opacity="1"/>
+<text x="40" y="497" fill="#f2f7ff" font-size="16" font-weight="500" text-anchor="start">Check-in</text>
+<text x="347" y="497" fill="#45deeb" font-size="16" font-weight="700" text-anchor="end">08:00</text>
+<rect x="24" y="533" width="342" height="57" rx="12" fill="#142741" opacity="1"/>
+<text x="40" y="568" fill="#f2f7ff" font-size="16" font-weight="500" text-anchor="start">Check-out</text>
+<text x="347" y="568" fill="#45deeb" font-size="16" font-weight="700" text-anchor="end">11:00</text>
+<rect x="24" y="604" width="342" height="57" rx="12" fill="#142741" opacity="1"/>
+<text x="40" y="639" fill="#f2f7ff" font-size="16" font-weight="500" text-anchor="start">Credit</text>
+<text x="347" y="639" fill="#45deeb" font-size="16" font-weight="700" text-anchor="end">0.50</text>
+<rect x="24" y="738" width="342" height="56" rx="14" fill="#45deeb" opacity="1"/>
+<text x="195" y="773" fill="#0a1629" font-size="19" font-weight="750" text-anchor="middle">View record</text>
+<rect x="136" y="824" width="118" height="5" rx="3" fill="#91a1b7" opacity="1"/>
+</svg>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Corner TL -->
+    <item android:top="0dp" android:left="0dp" android:right="180dp" android:bottom="180dp">
+        <shape android:shape="rectangle">
+            <stroke android:width="3dp" android:color="#00B4FF"/>
+            <solid android:color="#00000000"/>
+            <corners android:topLeftRadius="12dp"/>
+        </shape>
+    </item>
+    <!-- Corner TR -->
+    <item android:top="0dp" android:left="180dp" android:right="0dp" android:bottom="180dp">
+        <shape android:shape="rectangle">
+            <stroke android:width="3dp" android:color="#00B4FF"/>
+            <solid android:color="#00000000"/>
+            <corners android:topRightRadius="12dp"/>
+        </shape>
+    </item>
+    <!-- Corner BL -->
+    <item android:top="180dp" android:left="0dp" android:right="180dp" android:bottom="0dp">
+        <shape android:shape="rectangle">
+            <stroke android:width="3dp" android:color="#00B4FF"/>
+            <solid android:color="#00000000"/>
+            <corners android:bottomLeftRadius="12dp"/>
+        </shape>
+    </item>
+    <!-- Corner BR -->
+    <item android:top="180dp" android:left="180dp" android:right="0dp" android:bottom="0dp">
+        <shape android:shape="rectangle">
+            <stroke android:width="3dp" android:color="#00B4FF"/>
+            <solid android:color="#00000000"/>
+            <corners android:bottomRightRadius="12dp"/>
+        </shape>
+    </item>
+</layer-list>

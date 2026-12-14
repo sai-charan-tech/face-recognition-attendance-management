@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AI Attendance System</string>
+    <string name="login_title">SYSTEM SECURE LOGIN</string>
+    <string name="login_subtitle">Next-Generation Biometric Attendance</string>
+    <string name="btn_login">LOGIN</string>
+    <string name="btn_create_account">Create New Account</string>
+    <string name="btn_forgot">Forgot Password?</string>
+    <string name="register_student">Student Registration</string>
+    <string name="attendance_marking">Attendance Marking</string>
+    <string name="attendance_details">Attendance Details</string>
+    <string name="today_attendance">Today\'s Attendance</string>
+    <string name="admin_panel">Admin Panel</string>
+    <string name="face_scan">FACE SCAN</string>
+</resources>

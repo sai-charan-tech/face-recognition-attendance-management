@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0D1B2A">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Student Registration"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#E0E1DD"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- All your existing EditTexts (unchanged) -->
+
+        <!-- Name -->
+        <EditText
+            android:id="@+id/nameEt"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Student Name"
+            android:background="@drawable/edittext_bg"
+            android:padding="12dp"
+            android:textColor="#000000"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- PIN -->
+        <EditText
+            android:id="@+id/pinEt"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="PIN Number"
+            android:inputType="number"
+            android:background="@drawable/edittext_bg"
+            android:padding="12dp"
+            android:textColor="#000000"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Department -->
+        <EditText
+            android:id="@+id/deptEt"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Department"
+            android:background="@drawable/edittext_bg"
+            android:padding="12dp"
+            android:textColor="#000000"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Course -->
+        <EditText
+            android:id="@+id/courseEt"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Course"
+            android:background="@drawable/edittext_bg"
+            android:padding="12dp"
+            android:textColor="#000000"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Semester -->
+        <EditText
+            android:id="@+id/semEt"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Semester"
+            android:background="@drawable/edittext_bg"
+            android:padding="12dp"
+            android:textColor="#000000"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Year -->
+        <EditText
+            android:id="@+id/yearEt"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Year"
+            android:background="@drawable/edittext_bg"
+            android:padding="12dp"
+            android:textColor="#000000"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Phone -->
+        <EditText
+            android:id="@+id/phoneEt"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Phone Number"
+            android:inputType="phone"
+            android:background="@drawable/edittext_bg"
+            android:padding="12dp"
+            android:textColor="#000000"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Email -->
+        <EditText
+            android:id="@+id/emailEt"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Email"
+            android:inputType="textEmailAddress"
+            android:background="@drawable/edittext_bg"
+            android:padding="12dp"
+            android:textColor="#000000"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- DOB -->
+        <EditText
+            android:id="@+id/dobEt"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Date of Birth"
+            android:background="@drawable/edittext_bg"
+            android:padding="12dp"
+            android:textColor="#000000"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- College -->
+        <EditText
+            android:id="@+id/collegeEt"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="College Name"
+            android:background="@drawable/edittext_bg"
+            android:padding="12dp"
+            android:textColor="#000000"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Register Button -->
+        <Button
+            android:id="@+id/registerBtn"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Register Student"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:backgroundTint="#43A047"
+            android:layout_marginBottom="15dp"/>
+
+        <!-- Capture Samples Button -->
+        <Button
+            android:id="@+id/captureBtn"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Capture Face Samples (300)"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:backgroundTint="#1E88E5"
+            android:layout_marginBottom="10dp"/>
+
+        <!-- Sample Counter -->
+        <TextView
+            android:id="@+id/sampleCounterText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Samples Captured: 0 / 300"
+            android:textColor="#E0E1DD"
+            android:textSize="16sp"
+            android:layout_marginTop="10dp"/>
+
+    </LinearLayout>
+</ScrollView>

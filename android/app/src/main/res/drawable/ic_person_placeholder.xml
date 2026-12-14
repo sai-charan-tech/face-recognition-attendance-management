@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ic_person_placeholder.xml
+    Place in:  res/drawable/ic_person_placeholder.xml
+    Used as fallback avatar when student photo is not yet uploaded.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="56dp"
+    android:height="56dp"
+    android:viewportWidth="56"
+    android:viewportHeight="56">
+
+    <!-- Background circle -->
+    <path
+        android:fillColor="#1E3A5F"
+        android:pathData="M28,28
+            m-28,0
+            a28,28 0 1,0 56,0
+            a28,28 0 1,0 -56,0"/>
+
+    <!-- Head circle -->
+    <path
+        android:fillColor="#64B5F6"
+        android:pathData="M28,14
+            m-7,0
+            a7,7 0 1,0 14,0
+            a7,7 0 1,0 -14,0"/>
+
+    <!-- Body / shoulders -->
+    <path
+        android:fillColor="#64B5F6"
+        android:pathData="M28,26
+            C18,26 12,31 12,42
+            L44,42
+            C44,31 38,26 28,26 Z"/>
+
+</vector>

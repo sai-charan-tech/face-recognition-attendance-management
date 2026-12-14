@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ================================================= -->
+    <!-- BACKGROUND COLORS -->
+    <!-- ================================================= -->
+
+    <color name="bg_dark">#080F1A</color>
+    <color name="bg_surface">#0D1B2A</color>
+    <color name="card_bg">#111E2E</color>
+    <color name="card_bg2">#162033</color>
+
+    <!-- ================================================= -->
+    <!-- ACCENT COLORS -->
+    <!-- ================================================= -->
+
+    <color name="accent_blue">#00B4FF</color>
+    <color name="accent_blue_dark">#0077CC</color>
+    <color name="accent_cyan">#00E5FF</color>
+    <color name="accent_green">#00E676</color>
+    <color name="accent_orange">#FF6D00</color>
+    <color name="accent_red">#FF1744</color>
+    <color name="accent_yellow">#FFD600</color>
+
+    <!-- ================================================= -->
+    <!-- TEXT COLORS -->
+    <!-- ================================================= -->
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <color name="text_primary">#E8F4FF</color>
+    <color name="text_secondary">#7BAEC8</color>
+    <color name="text_hint">#4A6E8A</color>
+
+    <!-- ================================================= -->
+    <!-- STATUS COLORS -->
+    <!-- ================================================= -->
+
+    <color name="status_present_in">#00C853</color>
+    <color name="status_present_out">#0091EA</color>
+    <color name="status_half_day">#FF6D00</color>
+    <color name="status_absent">#FF1744</color>
+
+    <!-- ================================================= -->
+    <!-- BORDER COLORS -->
+    <!-- ================================================= -->
+
+    <color name="border_color">#1A3050</color>
+    <color name="border_glow">#003D60</color>
+
+    <!-- ================================================= -->
+    <!-- MATERIAL COLORS -->
+    <!-- ================================================= -->
+
+    <color name="colorPrimary">#00B4FF</color>
+    <color name="colorPrimaryVariant">#0077CC</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+
+    <color name="colorSecondary">#00E5FF</color>
+    <color name="colorOnSecondary">#080F1A</color>
+
+    <color name="colorAccent">#00E5FF</color>
+
+    <!-- ================================================= -->
+    <!-- EXTRA -->
+    <!-- ================================================= -->
+
+    <color name="green_ok">#00E676</color>
+    <color name="red_err">#FF1744</color>
+
+</resources>

@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0D1B2A">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <ProgressBar
+            android:id="@+id/progressBar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:visibility="gone"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Stats Card -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardBackgroundColor="#1A2A3A"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="8dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="SYSTEM STATISTICS"
+                    android:textColor="#64B5F6"
+                    android:textSize="13sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="12dp"/>
+
+                <!-- Row 1 -->
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:layout_marginBottom="8dp">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:text="Total Students"
+                        android:textColor="#90A4AE" android:textSize="13sp"/>
+                    <TextView android:id="@+id/tvTotalStudents" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="0"
+                        android:textColor="#FFFFFF" android:textSize="14sp" android:textStyle="bold"/>
+                </LinearLayout>
+
+                <!-- Row 2 -->
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:layout_marginBottom="8dp">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:text="Trained Students"
+                        android:textColor="#90A4AE" android:textSize="13sp"/>
+                    <TextView android:id="@+id/tvTrainedStudents" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="0"
+                        android:textColor="#4CAF50" android:textSize="14sp" android:textStyle="bold"/>
+                </LinearLayout>
+
+                <!-- Row 3 -->
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:layout_marginBottom="8dp">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:text="Present Today"
+                        android:textColor="#90A4AE" android:textSize="13sp"/>
+                    <TextView android:id="@+id/tvTodayPresent" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="0"
+                        android:textColor="#4CAF50" android:textSize="14sp" android:textStyle="bold"/>
+                </LinearLayout>
+
+                <!-- Row 4 -->
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:layout_marginBottom="8dp">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:text="Absent Today"
+                        android:textColor="#90A4AE" android:textSize="13sp"/>
+                    <TextView android:id="@+id/tvTodayAbsent" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="0"
+                        android:textColor="#F44336" android:textSize="14sp" android:textStyle="bold"/>
+                </LinearLayout>
+
+                <!-- Row 5 -->
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:layout_marginBottom="8dp">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:text="Avg Attendance"
+                        android:textColor="#90A4AE" android:textSize="13sp"/>
+                    <TextView android:id="@+id/tvAvgAttendance" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="0.0%"
+                        android:textColor="#FFC107" android:textSize="14sp" android:textStyle="bold"/>
+                </LinearLayout>
+
+                <!-- Row 6 -->
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:layout_marginBottom="8dp">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:text="Working Days"
+                        android:textColor="#90A4AE" android:textSize="13sp"/>
+                    <TextView android:id="@+id/tvTotalDays" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="0"
+                        android:textColor="#FFFFFF" android:textSize="14sp" android:textStyle="bold"/>
+                </LinearLayout>
+
+                <!-- Row 7 -->
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:layout_marginBottom="8dp">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:text="AI Accuracy"
+                        android:textColor="#90A4AE" android:textSize="13sp"/>
+                    <TextView android:id="@+id/tvAiAccuracy" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="90.0%"
+                        android:textColor="#64B5F6" android:textSize="14sp" android:textStyle="bold"/>
+                </LinearLayout>
+
+                <!-- Model status -->
+                <TextView
+                    android:id="@+id/tvModelStatus"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="⚠ Model Not Loaded"
+                    android:textColor="#FF9800"
+                    android:textSize="13sp"
+                    android:layout_marginTop="4dp"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Actions Card -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardBackgroundColor="#1A2A3A"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="8dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="SEND REPORTS"
+                    android:textColor="#64B5F6"
+                    android:textSize="13sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="12dp"/>
+
+                <EditText
+                    android:id="@+id/etReportEmail"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:hint="Admin / Principal Email"
+                    android:textColorHint="#546E7A"
+                    android:textColor="#FFFFFF"
+                    android:inputType="textEmailAddress"
+                    android:background="#263238"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="12dp"
+                    android:layout_marginBottom="10dp"/>
+
+                <Button
+                    android:id="@+id/btnSendAllReports"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="SEND ALL REPORTS"
+                    android:backgroundTint="#1565C0"
+                    android:textColor="#FFFFFF"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="8dp"/>
+
+                <Button
+                    android:id="@+id/btnSendFullReport"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="SEND FULL REPORT"
+                    android:backgroundTint="#00695C"
+                    android:textColor="#FFFFFF"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="8dp"/>
+
+                <Button
+                    android:id="@+id/btnRetrainModel"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="RETRAIN AI MODEL"
+                    android:backgroundTint="#4527A0"
+                    android:textColor="#FFFFFF"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="8dp"/>
+
+                <Button
+                    android:id="@+id/btnClearData"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="CLEAR DATA"
+                    android:backgroundTint="#B71C1C"
+                    android:textColor="#FFFFFF"
+                    android:textStyle="bold"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+    </LinearLayout>
+</ScrollView>

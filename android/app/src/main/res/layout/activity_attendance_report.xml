@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF">
+
+    <!-- TITLE -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ATTENDANCE RECORDS"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:padding="12dp"
+        android:background="#1976D2"
+        android:textColor="#FFFFFF"/>
+
+    <!-- PROGRESS BAR -->
+    <ProgressBar
+        android:id="@+id/progressBar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:visibility="gone"
+        android:layout_margin="10dp"/>
+
+    <!-- TABLE HEADER -->
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="#EEEEEE"
+            android:padding="6dp">
+
+            <TextView android:layout_width="100dp" android:layout_height="wrap_content" android:text="PIN" android:textStyle="bold"/>
+            <TextView android:layout_width="140dp" android:layout_height="wrap_content" android:text="NAME" android:textStyle="bold"/>
+            <TextView android:layout_width="140dp" android:layout_height="wrap_content" android:text="DEPARTMENT" android:textStyle="bold"/>
+            <TextView android:layout_width="140dp" android:layout_height="wrap_content" android:text="COLLEGE" android:textStyle="bold"/>
+            <TextView android:layout_width="100dp" android:layout_height="wrap_content" android:text="TIME" android:textStyle="bold"/>
+            <TextView android:layout_width="120dp" android:layout_height="wrap_content" android:text="DATE" android:textStyle="bold"/>
+            <TextView android:layout_width="120dp" android:layout_height="wrap_content" android:text="STATUS" android:textStyle="bold"/>
+            <TextView android:layout_width="120dp" android:layout_height="wrap_content" android:text="TOTAL DAYS" android:textStyle="bold"/>
+            <TextView android:layout_width="140dp" android:layout_height="wrap_content" android:text="PRESENT DAYS" android:textStyle="bold"/>
+            <TextView android:layout_width="120dp" android:layout_height="wrap_content" android:text="PERCENTAGE" android:textStyle="bold"/>
+
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <!-- TABLE BODY -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- BOTTOM BUTTONS -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:padding="10dp">
+
+        <Button
+            android:id="@+id/btnShare"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:text="SHARE"
+            android:backgroundTint="#4CAF50"
+            android:textColor="#FFFFFF"
+            android:layout_marginEnd="8dp"/>
+
+        <Button
+            android:id="@+id/btnSendAll"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:text="SEND ALL"
+            android:backgroundTint="#F44336"
+            android:textColor="#FFFFFF"/>
+
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_dark">
+
+    <!-- ── Camera preview (hidden until face scan starts) ──── -->
+    <androidx.camera.view.PreviewView
+        android:id="@+id/previewView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone" />
+
+    <!-- ── Scan overlay (shown over camera) ──────────────── -->
+    <FrameLayout
+        android:id="@+id/scanOverlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#99000000"
+        android:visibility="gone">
+
+        <ImageView
+            android:layout_width="240dp"
+            android:layout_height="240dp"
+            android:layout_gravity="center"
+            android:src="@drawable/face_scan_frame"
+            android:alpha="0.85"
+            android:contentDescription="Scanning" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal|bottom"
+            android:layout_marginBottom="80dp"
+            android:text="📷  Scanning face… look at camera"
+            android:textColor="@color/white"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+    </FrameLayout>
+
+    <!-- ── Main PIN-pad UI (full screen scroll) ──────────── -->
+    <ScrollView
+        android:id="@+id/mainUI"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- College + Time header -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:paddingTop="20dp"
+                android:paddingBottom="12dp">
+
+                <TextView
+                    android:id="@+id/tvCollegeName"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="COLLEGE ATTENDANCE MARKING"
+                    android:textColor="@color/accent_blue"
+                    android:textSize="17sp"
+                    android:textStyle="bold"
+                    android:gravity="center" />
+
+                <TextView
+                    android:id="@+id/tvDateTime"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="Mon, 01 Jan 2026  00:00:00"
+                    android:textColor="@color/white"
+                    android:textSize="14sp"
+                    android:fontFamily="monospace" />
+            </LinearLayout>
+
+            <!-- Status text -->
+            <TextView
+                android:id="@+id/tvStatus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:text="🔢  Enter your 6-digit PIN below"
+                android:textColor="@color/text_hint"
+                android:textSize="13sp"
+                android:gravity="center" />
+
+            <!-- PIN display card -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="20dp"
+                app:cardBackgroundColor="@color/card_bg"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="8dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="20dp"
+                    android:gravity="center">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="ENTER YOUR PIN NUMBER"
+                        android:textColor="@color/text_hint"
+                        android:textSize="11sp"
+                        android:letterSpacing="0.12" />
+
+                    <TextView
+                        android:id="@+id/tvPinDisplay"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:text="○ ○ ○ ○ ○ ○"
+                        android:textColor="@color/accent_blue"
+                        android:textSize="34sp"
+                        android:textStyle="bold"
+                        android:fontFamily="monospace"
+                        android:letterSpacing="0.3" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- PIN PAD -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                app:cardBackgroundColor="@color/card_bg"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="8dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <!-- Row 1: 1 2 3 -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginBottom="8dp">
+                        <Button android:id="@+id/btn1" style="@style/PinButton" android:text="1" />
+                        <Button android:id="@+id/btn2" style="@style/PinButton" android:text="2" />
+                        <Button android:id="@+id/btn3" style="@style/PinButton" android:text="3" />
+                    </LinearLayout>
+
+                    <!-- Row 2: 4 5 6 -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginBottom="8dp">
+                        <Button android:id="@+id/btn4" style="@style/PinButton" android:text="4" />
+                        <Button android:id="@+id/btn5" style="@style/PinButton" android:text="5" />
+                        <Button android:id="@+id/btn6" style="@style/PinButton" android:text="6" />
+                    </LinearLayout>
+
+                    <!-- Row 3: 7 8 9 -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginBottom="8dp">
+                        <Button android:id="@+id/btn7" style="@style/PinButton" android:text="7" />
+                        <Button android:id="@+id/btn8" style="@style/PinButton" android:text="8" />
+                        <Button android:id="@+id/btn9" style="@style/PinButton" android:text="9" />
+                    </LinearLayout>
+
+                    <!-- Row 4: Clear  0  ← -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+                        <Button
+                            android:id="@+id/btnClear"
+                            android:layout_width="0dp"
+                            android:layout_height="64dp"
+                            android:layout_weight="1"
+                            android:layout_margin="4dp"
+                            android:background="@drawable/btn_red_outline"
+                            android:text="CLR"
+                            android:textColor="@color/red_err"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+                        <Button android:id="@+id/btn0" style="@style/PinButton" android:text="0" />
+                        <Button
+                            android:id="@+id/btnBackspace"
+                            android:layout_width="0dp"
+                            android:layout_height="64dp"
+                            android:layout_weight="1"
+                            android:layout_margin="4dp"
+                            android:background="@drawable/btn_outline"
+                            android:text="⌫"
+                            android:textColor="@color/white"
+                            android:textSize="20sp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- FACE SCAN BUTTON -->
+            <Button
+                android:id="@+id/btnFaceScan"
+                android:layout_width="match_parent"
+                android:layout_height="58dp"
+                android:layout_marginBottom="24dp"
+                android:background="@drawable/btn_blue_gradient"
+                android:text="🔍  FACE SCAN"
+                android:textColor="@color/white"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:enabled="false" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</RelativeLayout>

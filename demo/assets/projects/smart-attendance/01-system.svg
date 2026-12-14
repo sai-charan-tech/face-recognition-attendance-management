@@ -1,0 +1,75 @@
+<svg width="450pt" height="339pt"
+ viewBox="0.00 0.00 450.22 338.72" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(27.36 311.36)">
+<title>AI Face Attendance · System architecture</title>
+<polygon fill="#f6f9fc" stroke="transparent" points="-27.36,27.36 -27.36,-311.36 422.86,-311.36 422.86,27.36 -27.36,27.36"/>
+<text text-anchor="middle" x="197.75" y="-267.2" font-family="DejaVu Sans Bold" font-size="16.00" fill="#102f45">System architecture</text>
+<text text-anchor="middle" x="197.75" y="-249.2" font-family="DejaVu Sans Bold" font-size="16.00" fill="#102f45"> </text>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#123454" stroke="#123454" stroke-width="1.3" d="M240.5,-240C240.5,-240 119.5,-240 119.5,-240 113.5,-240 107.5,-234 107.5,-228 107.5,-228 107.5,-216 107.5,-216 107.5,-210 113.5,-204 119.5,-204 119.5,-204 240.5,-204 240.5,-204 246.5,-204 252.5,-210 252.5,-216 252.5,-216 252.5,-228 252.5,-228 252.5,-234 246.5,-240 240.5,-240"/>
+<text text-anchor="middle" x="180" y="-218.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Android operator</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="white" stroke="#8fb1c2" stroke-width="1.3" d="M214,-172C214,-172 146,-172 146,-172 140,-172 134,-166 134,-160 134,-160 134,-148 134,-148 134,-142 140,-136 146,-136 146,-136 214,-136 214,-136 220,-136 226,-142 226,-148 226,-148 226,-160 226,-160 226,-166 220,-172 214,-172"/>
+<text text-anchor="middle" x="180" y="-150.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">ApiClient</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n1</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M180,-203.66C180,-196.29 180,-187.57 180,-179.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="182.45,-179.45 180,-172.45 177.55,-179.45 182.45,-179.45"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="white" stroke="#8fb1c2" stroke-width="1.3" d="M223.5,-104C223.5,-104 136.5,-104 136.5,-104 130.5,-104 124.5,-98 124.5,-92 124.5,-92 124.5,-80 124.5,-80 124.5,-74 130.5,-68 136.5,-68 136.5,-68 223.5,-68 223.5,-68 229.5,-68 235.5,-74 235.5,-80 235.5,-80 235.5,-92 235.5,-92 235.5,-98 229.5,-104 223.5,-104"/>
+<text text-anchor="middle" x="180" y="-82.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Flask appv5</text>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n1&#45;&gt;n2</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M180,-135.66C180,-128.29 180,-119.57 180,-111.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="182.45,-111.45 180,-104.45 177.55,-111.45 182.45,-111.45"/>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#d7f4ef" stroke="#62baad" stroke-width="1.3" d="M66,-36C66,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 66,0 66,0 72,0 78,-6 78,-12 78,-12 78,-24 78,-24 78,-30 72,-36 66,-36"/>
+<text text-anchor="middle" x="39" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#144b4b">MySQL</text>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n2&#45;&gt;n3</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M143.32,-67.83C124.55,-59.05 101.6,-48.3 82,-39.13"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="82.87,-36.83 75.49,-36.08 80.8,-41.27 82.87,-36.83"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#d7f4ef" stroke="#62baad" stroke-width="1.3" d="M252,-36C252,-36 108,-36 108,-36 102,-36 96,-30 96,-24 96,-24 96,-12 96,-12 96,-6 102,0 108,0 108,0 252,0 252,0 258,0 264,-6 264,-12 264,-12 264,-24 264,-24 264,-30 258,-36 252,-36"/>
+<text text-anchor="middle" x="180" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#144b4b">OpenCV and images</text>
+</g>
+<!-- n2&#45;&gt;n4 -->
+<g id="edge4" class="edge">
+<title>n2&#45;&gt;n4</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M180,-67.66C180,-60.29 180,-51.57 180,-43.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="182.45,-43.45 180,-36.45 177.55,-43.45 182.45,-43.45"/>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="#d7f4ef" stroke="#62baad" stroke-width="1.3" d="M383.5,-36C383.5,-36 294.5,-36 294.5,-36 288.5,-36 282.5,-30 282.5,-24 282.5,-24 282.5,-12 282.5,-12 282.5,-6 288.5,0 294.5,0 294.5,0 383.5,0 383.5,0 389.5,0 395.5,-6 395.5,-12 395.5,-12 395.5,-24 395.5,-24 395.5,-30 389.5,-36 383.5,-36"/>
+<text text-anchor="middle" x="339" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#144b4b">Async email</text>
+</g>
+<!-- n2&#45;&gt;n5 -->
+<g id="edge5" class="edge">
+<title>n2&#45;&gt;n5</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M221.36,-67.83C242.8,-58.93 269.09,-48.02 291.37,-38.77"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="292.32,-41.03 297.85,-36.08 290.44,-36.5 292.32,-41.03"/>
+</g>
+</g>
+</svg>

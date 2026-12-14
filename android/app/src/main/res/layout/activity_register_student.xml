@@ -1,0 +1,340 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0D1B2A">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- ── Title ─────────────────────────────────────────────── -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Student Registration"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#E0E1DD"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- ── PIN Result (shown after registration) ─────────────── -->
+        <LinearLayout
+            android:id="@+id/layoutPinResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#1A2E42"
+            android:padding="16dp"
+            android:layout_marginBottom="12dp"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Your PIN Number"
+                android:textColor="#90CAF9"
+                android:textSize="13sp"/>
+
+            <TextView
+                android:id="@+id/tvPinDisplay"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="------"
+                android:textColor="#FFD700"
+                android:textSize="32sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.3"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="⚠ Save this PIN – needed for attendance!"
+                android:textColor="#FF8A65"
+                android:textSize="12sp"/>
+        </LinearLayout>
+
+        <!-- ── Camera Container (hidden until capture starts) ─────── -->
+        <FrameLayout
+            android:id="@+id/cameraContainer"
+            android:layout_width="match_parent"
+            android:layout_height="280dp"
+            android:layout_marginBottom="12dp"
+            android:background="#000000"
+            android:visibility="gone">
+
+            <androidx.camera.view.PreviewView
+                android:id="@+id/previewView"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"/>
+
+            <!-- Countdown overlay -->
+            <TextView
+                android:id="@+id/tvCountdown"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="top|end"
+                android:layout_margin="12dp"
+                android:text=""
+                android:textColor="#FFD700"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:background="#AA000000"
+                android:padding="8dp"/>
+
+            <!-- "Look at camera" label -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="bottom"
+                android:background="#AA000000"
+                android:text="📸 Look directly at camera"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:padding="8dp"/>
+        </FrameLayout>
+
+        <!-- ── Sample Progress ───────────────────────────────────── -->
+        <ProgressBar
+            android:id="@+id/progressCapture"
+            style="@android:style/Widget.ProgressBar.Horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="12dp"
+            android:layout_marginBottom="4dp"
+            android:visibility="gone"/>
+
+        <TextView
+            android:id="@+id/tvSampleCount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Samples: 0 / 300"
+            android:textColor="#90CAF9"
+            android:textSize="14sp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- ══════════════ FORM FIELDS ══════════════ -->
+
+        <!-- Name -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Full Name *" android:textColor="#B0BEC5" android:textSize="12sp"/>
+        <EditText
+            android:id="@+id/etName"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Student Full Name"
+            android:background="@drawable/edittext_bg"
+            android:padding="12dp"
+            android:textColor="#000000"
+            android:inputType="textPersonName"
+            android:layout_marginBottom="10dp"/>
+
+        <!-- College -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="College *" android:textColor="#B0BEC5" android:textSize="12sp"/>
+        <EditText
+            android:id="@+id/etCollege"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="College Name"
+            android:background="@drawable/edittext_bg"
+            android:padding="12dp"
+            android:textColor="#000000"
+            android:inputType="textCapWords"
+            android:layout_marginBottom="10dp"/>
+
+        <!-- Department -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Department *" android:textColor="#B0BEC5" android:textSize="12sp"/>
+        <EditText
+            android:id="@+id/etDepartment"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="e.g. Computer Science"
+            android:background="@drawable/edittext_bg"
+            android:padding="12dp"
+            android:textColor="#000000"
+            android:inputType="textCapWords"
+            android:layout_marginBottom="10dp"/>
+
+        <!-- Course & Semester (side by side) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="10dp">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginEnd="6dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Course" android:textColor="#B0BEC5" android:textSize="12sp"/>
+                <EditText
+                    android:id="@+id/etCourse"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:hint="B.Tech / MCA..."
+                    android:background="@drawable/edittext_bg"
+                    android:padding="12dp"
+                    android:textColor="#000000"
+                    android:inputType="textCapWords"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginStart="6dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Semester" android:textColor="#B0BEC5" android:textSize="12sp"/>
+                <EditText
+                    android:id="@+id/etSemester"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:hint="1 – 8"
+                    android:background="@drawable/edittext_bg"
+                    android:padding="12dp"
+                    android:textColor="#000000"
+                    android:inputType="number"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Year -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Year" android:textColor="#B0BEC5" android:textSize="12sp"/>
+        <EditText
+            android:id="@+id/etYear"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="1st / 2nd / 3rd / 4th"
+            android:background="@drawable/edittext_bg"
+            android:padding="12dp"
+            android:textColor="#000000"
+            android:inputType="textCapWords"
+            android:layout_marginBottom="10dp"/>
+
+        <!-- Phone -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Phone *" android:textColor="#B0BEC5" android:textSize="12sp"/>
+        <EditText
+            android:id="@+id/etPhone"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="10-digit mobile number"
+            android:background="@drawable/edittext_bg"
+            android:padding="12dp"
+            android:textColor="#000000"
+            android:inputType="phone"
+            android:layout_marginBottom="10dp"/>
+
+        <!-- Email -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Email" android:textColor="#B0BEC5" android:textSize="12sp"/>
+        <EditText
+            android:id="@+id/etEmail"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="demo@example.invalid"
+            android:background="@drawable/edittext_bg"
+            android:padding="12dp"
+            android:textColor="#000000"
+            android:inputType="textEmailAddress"
+            android:layout_marginBottom="10dp"/>
+
+        <!-- DOB -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Date of Birth" android:textColor="#B0BEC5" android:textSize="12sp"/>
+        <EditText
+            android:id="@+id/etDob"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Tap to select date"
+            android:background="@drawable/edittext_bg"
+            android:padding="12dp"
+            android:textColor="#000000"
+            android:focusable="false"
+            android:clickable="true"
+            android:layout_marginBottom="10dp"/>
+
+        <!-- Address -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Address" android:textColor="#B0BEC5" android:textSize="12sp"/>
+        <EditText
+            android:id="@+id/etAddress"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:hint="Full address"
+            android:background="@drawable/edittext_bg"
+            android:padding="12dp"
+            android:textColor="#000000"
+            android:inputType="textMultiLine"
+            android:gravity="top"
+            android:layout_marginBottom="14dp"/>
+
+        <!-- Gender -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Gender" android:textColor="#B0BEC5" android:textSize="12sp"/>
+        <RadioGroup
+            android:id="@+id/rgGender"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="20dp">
+            <RadioButton android:id="@+id/rbMale"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Male" android:textColor="#E0E1DD" android:checked="true"
+                android:layout_marginEnd="16dp"/>
+            <RadioButton android:id="@+id/rbFemale"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Female" android:textColor="#E0E1DD"
+                android:layout_marginEnd="16dp"/>
+            <RadioButton android:id="@+id/rbOther"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Other" android:textColor="#E0E1DD"/>
+        </RadioGroup>
+
+        <!-- ══════════════ BUTTONS ══════════════ -->
+
+        <!-- Step 1: Register + Capture Face -->
+        <Button
+            android:id="@+id/btnCaptureFace"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="📸  Register &amp; Capture Face (Auto 300 samples)"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:backgroundTint="#1565C0"
+            android:layout_marginBottom="10dp"/>
+
+        <!-- Step 2: View/Confirm registration -->
+        <Button
+            android:id="@+id/btnRegister"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="✅  Confirm &amp; Done"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:backgroundTint="#2E7D32"
+            android:enabled="false"
+            android:layout_marginBottom="10dp"/>
+
+        <!-- Reset -->
+        <Button
+            android:id="@+id/btnReset"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="🔄  Reset Form"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#546E7A"
+            android:layout_marginBottom="30dp"/>
+
+    </LinearLayout>
+</ScrollView>

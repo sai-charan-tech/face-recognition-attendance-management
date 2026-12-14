@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    item_student_attendance_row.xml
+    ────────────────────────────────
+    One row in the attendance table.
+    Columns (fixed widths matching the header):
+      # | Photo | PIN | Name | Attendance% | Present | Absent | Total | Status
+-->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="56dp"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:background="#0D1B2A"
+    android:foreground="?attr/selectableItemBackground"
+    android:clickable="true"
+    android:focusable="true">
+
+    <!-- Divider line at bottom -->
+    <View
+        android:layout_width="0dp"
+        android:layout_height="0dp"/>
+
+    <!-- Serial # -->
+    <TextView
+        android:id="@+id/tvSerial"
+        android:layout_width="36dp"
+        android:layout_height="wrap_content"
+        android:text="1"
+        android:textColor="#90A4AE"
+        android:textSize="12sp"
+        android:gravity="center"
+        android:paddingStart="6dp"/>
+
+    <!-- Photo (circular) -->
+    <ImageView
+        android:id="@+id/ivStudentPhoto"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:layout_marginEnd="4dp"
+        android:src="@android:drawable/ic_menu_camera"
+        android:background="@drawable/circle_bg"
+        android:scaleType="centerCrop"
+        android:clipToOutline="true"/>
+
+    <!-- PIN Number -->
+    <TextView
+        android:id="@+id/tvPin"
+        android:layout_width="90dp"
+        android:layout_height="wrap_content"
+        android:text="221CS001"
+        android:textColor="#64B5F6"
+        android:textSize="11sp"
+        android:gravity="center"
+        android:singleLine="true"
+        android:ellipsize="end"/>
+
+    <!-- Student Name (also shows college on second line) -->
+    <LinearLayout
+        android:layout_width="120dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+        <TextView
+            android:id="@+id/tvName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Student Name"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:singleLine="true"
+            android:ellipsize="end"/>
+        <TextView
+            android:id="@+id/tvCollege"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="College"
+            android:textColor="#546E7A"
+            android:textSize="9sp"
+            android:gravity="center"
+            android:singleLine="true"
+            android:ellipsize="end"
+            android:visibility="gone"/>
+        <TextView
+            android:id="@+id/tvBranch"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="CSE"
+            android:textColor="#90A4AE"
+            android:textSize="9sp"
+            android:gravity="center"
+            android:singleLine="true"/>
+        <TextView
+            android:id="@+id/tvCourse"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="B.Tech"
+            android:textColor="#546E7A"
+            android:textSize="9sp"
+            android:gravity="center"
+            android:singleLine="true"
+            android:visibility="gone"/>
+    </LinearLayout>
+
+    <!-- Attendance % -->
+    <TextView
+        android:id="@+id/tvAttendancePct"
+        android:layout_width="90dp"
+        android:layout_height="wrap_content"
+        android:text="92.55%"
+        android:textColor="#4CAF50"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        android:gravity="center"/>
+
+    <!-- Present Days -->
+    <TextView
+        android:id="@+id/tvPresentDays"
+        android:layout_width="72dp"
+        android:layout_height="wrap_content"
+        android:text="149"
+        android:textColor="#4CAF50"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        android:gravity="center"/>
+
+    <!-- Absent Days -->
+    <TextView
+        android:id="@+id/tvAbsentDays"
+        android:layout_width="72dp"
+        android:layout_height="wrap_content"
+        android:text="12"
+        android:textColor="#F44336"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        android:gravity="center"/>
+
+    <!-- Total Days -->
+    <TextView
+        android:id="@+id/tvTotalDays"
+        android:layout_width="72dp"
+        android:layout_height="wrap_content"
+        android:text="161"
+        android:textColor="#64B5F6"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        android:gravity="center"/>
+
+    <!-- Status Badge -->
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="80dp"
+        android:layout_height="wrap_content"
+        android:text="Excellent"
+        android:textColor="#4CAF50"
+        android:textSize="10sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:paddingTop="4dp"
+        android:paddingBottom="4dp"
+        android:paddingStart="6dp"
+        android:paddingEnd="6dp"/>
+
+</LinearLayout>

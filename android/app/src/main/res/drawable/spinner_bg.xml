@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    spinner_bg.xml
+    Place in:  res/drawable/spinner_bg.xml
+    Background for the Branch / Course / Year / Semester spinners.
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <corners android:radius="6dp"/>
+    <solid android:color="#1A2A3A"/>
+    <stroke
+        android:width="1dp"
+        android:color="#1976D2"/>
+    <padding
+        android:left="8dp"
+        android:top="4dp"
+        android:right="8dp"
+        android:bottom="4dp"/>
+</shape>

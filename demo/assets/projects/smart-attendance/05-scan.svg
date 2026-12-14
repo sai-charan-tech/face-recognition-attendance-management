@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" font-family="Arial,sans-serif"><title>Face match · illustrative interface</title>
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#0a1629" opacity="1"/>
+<text x="25" y="40" fill="#f2f7ff" font-size="14" font-weight="500" text-anchor="start">09:41</text>
+<text x="365" y="40" fill="#45deeb" font-size="13" font-weight="700" text-anchor="end">DEMO</text>
+<rect x="24" y="75" width="30" height="30" rx="8" fill="#45deeb" opacity="1"/>
+<text x="39" y="97" fill="#0a1629" font-size="18" font-weight="800" text-anchor="middle">A</text>
+<text x="67" y="97" fill="#45deeb" font-size="15" font-weight="800" text-anchor="start">ATTENDANCE</text>
+<text x="23" y="163" fill="#f5f9ff" font-size="31" font-weight="750" text-anchor="start">Face match</text>
+<rect x="24" y="195" width="342" height="214" rx="20" fill="#142741" opacity="1"/>
+<circle cx="195" cy="293" r="85" fill="#0a1629"/>
+<circle cx="195" cy="268" r="28" fill="#45deeb"/>
+<path d="M140 346 Q145 298 195 298 Q245 298 250 346Z" fill="#40c4cf"/>
+<rect x="61" y="297" width="268" height="2" rx="0" fill="#d7ffff" opacity="1"/>
+<text x="195" y="393" fill="#45deeb" font-size="13" font-weight="700" text-anchor="middle">SIMULATED MATCH</text>
+<text x="25" y="445" fill="#45deeb" font-size="13" font-weight="700" text-anchor="start">ILLUSTRATIVE DATA</text>
+<rect x="24" y="462" width="342" height="57" rx="12" fill="#142741" opacity="1"/>
+<text x="40" y="497" fill="#f2f7ff" font-size="16" font-weight="500" text-anchor="start">PIN</text>
+<text x="347" y="497" fill="#45deeb" font-size="16" font-weight="700" text-anchor="end">Matched</text>
+<rect x="24" y="533" width="342" height="57" rx="12" fill="#142741" opacity="1"/>
+<text x="40" y="568" fill="#f2f7ff" font-size="16" font-weight="500" text-anchor="start">Distance</text>
+<text x="347" y="568" fill="#45deeb" font-size="16" font-weight="700" text-anchor="end">400 m</text>
+<rect x="24" y="604" width="342" height="57" rx="12" fill="#142741" opacity="1"/>
+<text x="40" y="639" fill="#f2f7ff" font-size="16" font-weight="500" text-anchor="start">Next step</text>
+<text x="347" y="639" fill="#45deeb" font-size="16" font-weight="700" text-anchor="end">Review visit</text>
+<rect x="24" y="738" width="342" height="56" rx="14" fill="#45deeb" opacity="1"/>
+<text x="195" y="773" fill="#0a1629" font-size="19" font-weight="700" text-anchor="middle">Check attendance</text>
+<rect x="136" y="824" width="118" height="5" rx="3" fill="#91a1b7" opacity="1"/>
+</svg>

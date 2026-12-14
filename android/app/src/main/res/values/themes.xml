@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- ================================================= -->
+    <!-- MAIN APP THEME -->
+    <!-- ================================================= -->
+
+    <style
+        name="Theme.AttendanceFrontend"
+        parent="Theme.MaterialComponents.DayNight.NoActionBar">
+
+        <!-- Primary -->
+        <item name="colorPrimary">@color/accent_blue</item>
+        <item name="colorPrimaryVariant">@color/accent_blue_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- Secondary -->
+        <item name="colorSecondary">@color/accent_cyan</item>
+        <item name="colorOnSecondary">@color/bg_dark</item>
+
+        <!-- Background -->
+        <item name="android:windowBackground">@color/bg_dark</item>
+
+        <!-- Status Bar -->
+        <item name="android:statusBarColor">@color/bg_dark</item>
+
+        <!-- Navigation Bar -->
+        <item name="android:navigationBarColor">@color/bg_dark</item>
+
+        <!-- Text -->
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+
+        <!-- Font -->
+        <item name="android:fontFamily">sans-serif</item>
+
+        <!-- Disable Action Bar -->
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+
+    </style>
+
+    <!-- ================================================= -->
+    <!-- PIN BUTTON STYLE -->
+    <!-- ================================================= -->
+
+    <style name="PinButton">
+
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">64dp</item>
+
+        <item name="android:layout_weight">1</item>
+
+        <item name="android:layout_margin">4dp</item>
+
+        <item name="android:background">@drawable/btn_pin_key</item>
+
+        <item name="android:textColor">@color/white</item>
+
+        <item name="android:textSize">22sp</item>
+
+        <item name="android:textStyle">bold</item>
+
+    </style>
+
+    <!-- ================================================= -->
+    <!-- CHIP STYLE -->
+    <!-- ================================================= -->
+
+    <style name="ChipStyle">
+
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">16dp</item>
+
+        <item name="android:paddingTop">6dp</item>
+        <item name="android:paddingBottom">6dp</item>
+
+        <item name="android:textSize">12sp</item>
+
+        <item name="android:textStyle">bold</item>
+
+    </style>
+
+</resources>

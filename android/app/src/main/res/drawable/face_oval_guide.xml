@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    res/drawable/face_oval_guide.xml
+    A simple oval outline to guide the user to position their face.
+    Stroke only (transparent fill) so the camera preview shows through.
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+
+    <!-- Transparent fill — camera shows through -->
+    <solid android:color="#00000000" />
+
+    <!-- White dashed border -->
+    <stroke
+        android:width="3dp"
+        android:color="#CCFFFFFF"
+        android:dashWidth="12dp"
+        android:dashGap="6dp" />
+
+</shape>

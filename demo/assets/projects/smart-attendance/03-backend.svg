@@ -1,0 +1,111 @@
+<svg width="658pt" height="339pt"
+ viewBox="0.00 0.00 658.22 338.72" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(27.36 311.36)">
+<title>AI Face Attendance · Service components</title>
+<polygon fill="#f6f9fc" stroke="transparent" points="-27.36,27.36 -27.36,-311.36 630.86,-311.36 630.86,27.36 -27.36,27.36"/>
+<text text-anchor="middle" x="301.75" y="-267.2" font-family="DejaVu Sans Bold" font-size="16.00" fill="#102f45">Service components</text>
+<text text-anchor="middle" x="301.75" y="-249.2" font-family="DejaVu Sans Bold" font-size="16.00" fill="#102f45"> </text>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#123454" stroke="#123454" stroke-width="1.3" d="M262,-240C262,-240 175,-240 175,-240 169,-240 163,-234 163,-228 163,-228 163,-216 163,-216 163,-210 169,-204 175,-204 175,-204 262,-204 262,-204 268,-204 274,-210 274,-216 274,-216 274,-228 274,-228 274,-234 268,-240 262,-240"/>
+<text text-anchor="middle" x="218.5" y="-218.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Flask appv5</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="white" stroke="#8fb1c2" stroke-width="1.3" d="M119,-172C119,-172 12,-172 12,-172 6,-172 0,-166 0,-160 0,-160 0,-148 0,-148 0,-142 6,-136 12,-136 12,-136 119,-136 119,-136 125,-136 131,-142 131,-148 131,-148 131,-160 131,-160 131,-166 125,-172 119,-172"/>
+<text text-anchor="middle" x="65.5" y="-150.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Student routes</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n1</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M178.7,-203.83C158.16,-194.97 132.99,-184.11 111.61,-174.89"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="112.5,-172.61 105.1,-172.08 110.56,-177.1 112.5,-172.61"/>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="white" stroke="#8fb1c2" stroke-width="1.3" d="M275.5,-172C275.5,-172 161.5,-172 161.5,-172 155.5,-172 149.5,-166 149.5,-160 149.5,-160 149.5,-148 149.5,-148 149.5,-142 155.5,-136 161.5,-136 161.5,-136 275.5,-136 275.5,-136 281.5,-136 287.5,-142 287.5,-148 287.5,-148 287.5,-160 287.5,-160 287.5,-166 281.5,-172 275.5,-172"/>
+<text text-anchor="middle" x="218.5" y="-150.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Sample uploads</text>
+</g>
+<!-- n0&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n0&#45;&gt;n3</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M218.5,-203.66C218.5,-196.29 218.5,-187.57 218.5,-179.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="220.95,-179.45 218.5,-172.45 216.05,-179.45 220.95,-179.45"/>
+</g>
+<!-- n6 -->
+<g id="node7" class="node">
+<title>n6</title>
+<path fill="white" stroke="#8fb1c2" stroke-width="1.3" d="M430.5,-172C430.5,-172 334.5,-172 334.5,-172 328.5,-172 322.5,-166 322.5,-160 322.5,-160 322.5,-148 322.5,-148 322.5,-142 328.5,-136 334.5,-136 334.5,-136 430.5,-136 430.5,-136 436.5,-136 442.5,-142 442.5,-148 442.5,-148 442.5,-160 442.5,-160 442.5,-166 436.5,-172 430.5,-172"/>
+<text text-anchor="middle" x="382.5" y="-150.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Mark handler</text>
+</g>
+<!-- n0&#45;&gt;n6 -->
+<g id="edge6" class="edge">
+<title>n0&#45;&gt;n6</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M261.16,-203.83C283.27,-194.93 310.39,-184.02 333.38,-174.77"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="334.47,-176.97 340.05,-172.08 332.64,-172.42 334.47,-176.97"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#d7f4ef" stroke="#62baad" stroke-width="1.3" d="M92.5,-104C92.5,-104 38.5,-104 38.5,-104 32.5,-104 26.5,-98 26.5,-92 26.5,-92 26.5,-80 26.5,-80 26.5,-74 32.5,-68 38.5,-68 38.5,-68 92.5,-68 92.5,-68 98.5,-68 104.5,-74 104.5,-80 104.5,-80 104.5,-92 104.5,-92 104.5,-98 98.5,-104 92.5,-104"/>
+<text text-anchor="middle" x="65.5" y="-82.6" font-family="DejaVu Sans" font-size="13.00" fill="#144b4b">MySQL</text>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n1&#45;&gt;n2</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M65.5,-135.66C65.5,-128.29 65.5,-119.57 65.5,-111.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="67.95,-111.45 65.5,-104.45 63.05,-111.45 67.95,-111.45"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="white" stroke="#8fb1c2" stroke-width="1.3" d="M257.5,-104C257.5,-104 149.5,-104 149.5,-104 143.5,-104 137.5,-98 137.5,-92 137.5,-92 137.5,-80 137.5,-80 137.5,-74 143.5,-68 149.5,-68 149.5,-68 257.5,-68 257.5,-68 263.5,-68 269.5,-74 269.5,-80 269.5,-80 269.5,-92 269.5,-92 269.5,-98 263.5,-104 257.5,-104"/>
+<text text-anchor="middle" x="203.5" y="-82.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Training thread</text>
+</g>
+<!-- n3&#45;&gt;n4 -->
+<g id="edge4" class="edge">
+<title>n3&#45;&gt;n4</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M214.56,-135.66C212.88,-128.29 210.9,-119.57 209.08,-111.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="211.41,-110.74 207.47,-104.45 206.63,-111.82 211.41,-110.74"/>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="#d7f4ef" stroke="#62baad" stroke-width="1.3" d="M254,-36C254,-36 153,-36 153,-36 147,-36 141,-30 141,-24 141,-24 141,-12 141,-12 141,-6 147,0 153,0 153,0 254,0 254,0 260,0 266,-6 266,-12 266,-12 266,-24 266,-24 266,-30 260,-36 254,-36"/>
+<text text-anchor="middle" x="203.5" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#144b4b">Classifier XML</text>
+</g>
+<!-- n4&#45;&gt;n5 -->
+<g id="edge5" class="edge">
+<title>n4&#45;&gt;n5</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M203.5,-67.66C203.5,-60.29 203.5,-51.57 203.5,-43.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="205.95,-43.45 203.5,-36.45 201.05,-43.45 205.95,-43.45"/>
+</g>
+<!-- n7 -->
+<g id="node8" class="node">
+<title>n7</title>
+<path fill="#d7f4ef" stroke="#62baad" stroke-width="1.3" d="M465.5,-104C465.5,-104 299.5,-104 299.5,-104 293.5,-104 287.5,-98 287.5,-92 287.5,-92 287.5,-80 287.5,-80 287.5,-74 293.5,-68 299.5,-68 299.5,-68 465.5,-68 465.5,-68 471.5,-68 477.5,-74 477.5,-80 477.5,-80 477.5,-92 477.5,-92 477.5,-98 471.5,-104 465.5,-104"/>
+<text text-anchor="middle" x="382.5" y="-82.6" font-family="DejaVu Sans" font-size="13.00" fill="#144b4b">Attendance and reports</text>
+</g>
+<!-- n6&#45;&gt;n7 -->
+<g id="edge7" class="edge">
+<title>n6&#45;&gt;n7</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M382.5,-135.66C382.5,-128.29 382.5,-119.57 382.5,-111.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="384.95,-111.45 382.5,-104.45 380.05,-111.45 384.95,-111.45"/>
+</g>
+<!-- n8 -->
+<g id="node9" class="node">
+<title>n8</title>
+<path fill="#d7f4ef" stroke="#62baad" stroke-width="1.3" d="M591.5,-104C591.5,-104 507.5,-104 507.5,-104 501.5,-104 495.5,-98 495.5,-92 495.5,-92 495.5,-80 495.5,-80 495.5,-74 501.5,-68 507.5,-68 507.5,-68 591.5,-68 591.5,-68 597.5,-68 603.5,-74 603.5,-80 603.5,-80 603.5,-92 603.5,-92 603.5,-98 597.5,-104 591.5,-104"/>
+<text text-anchor="middle" x="549.5" y="-82.6" font-family="DejaVu Sans" font-size="13.00" fill="#144b4b">Mail thread</text>
+</g>
+<!-- n6&#45;&gt;n8 -->
+<g id="edge8" class="edge">
+<title>n6&#45;&gt;n8</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M425.94,-135.83C448.46,-126.93 476.07,-116.02 499.48,-106.77"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="500.67,-108.93 506.28,-104.08 498.87,-104.38 500.67,-108.93"/>
+</g>
+</g>
+</svg>
